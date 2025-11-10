@@ -1,0 +1,47 @@
+# -------------------------
+# Node + Mongo + Docker
+# -------------------------
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Temporary files
+tmp/
+*.tmp
+*.pid
+*.seed
+*.pid.lock
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Docker-specific
+docker-compose.override.yml
+data/
+volumes/
+*.tar
+
+# MongoDB data (if stored locally)
+mongo-data/
+db/
