@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User profile</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 50px; }
+    img { width: 200px; border-radius: 10px; }
+    input { width: 100%; padding: 8px; margin: 5px 0; }
+    button { padding: 10px 20px; margin-top: 10px; }
+    .container { max-width: 400px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>User profile</h2>
+    <form action="/update" method="POST">
+      <img src="<%= user.image %>" alt="User Image"><br><br>
+      <label>Name:</label>
+      <input type="text" name="name" value="<%= user.name %>"><br>
+      <label>Email:</label>
+      <input type="email" name="email" value="<%= user.email %>"><br>
+      <label>Interests:</label>
+      <input type="text" name="interests" value="<%= user.interests %>"><br>
+      <button type="submit">Save Changes</button>
+    </form>
+  </div>
+</body>
+</html>
